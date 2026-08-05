@@ -1,0 +1,24 @@
+# Build outputs
+build_file
+build-file
+a.out
+*.o
+*.out
+*.exe
+*.class
+
+# Lab binaries
+server
+client
+nfs_sim
+hdfs_sim
+lamport
+bully_election
+two_phase_commit
+byzantine
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
